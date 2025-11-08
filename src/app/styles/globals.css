@@ -1,0 +1,25 @@
+:root{
+  --accent: #7C4DFF;
+  --background: #0f1724;
+  --card: #0b1220;
+  --glass: rgba(255,255,255,0.04);
+  --muted: #9aa4b2;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+  color: #e6eef6;
+}
+
+@media print {
+  .hide-on-print { display:none; }
+}
